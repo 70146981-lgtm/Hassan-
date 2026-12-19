@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/screen_bg" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:padding="26dp">
+        <ImageView android:layout_width="76dp" android:layout_height="76dp" android:src="@drawable/ic_blood_drop" android:contentDescription="Blood drop logo" android:layout_marginTop="34dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BloodLink" android:textColor="@color/blood_red" android:textSize="30sp" android:textStyle="bold" android:layout_marginTop="12dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Find. Donate. Save." android:textColor="@color/text_secondary" android:textSize="15sp" android:layout_marginTop="4dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp" android:layout_marginTop="32dp" android:background="@drawable/bg_card">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Welcome back" android:textColor="@color/text_primary" android:textSize="23sp" android:textStyle="bold"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Login to continue helping people." android:textColor="@color/text_secondary" android:textSize="14sp" android:layout_marginTop="5dp" android:layout_marginBottom="20dp"/>
+            <EditText android:id="@+id/etEmail" android:layout_width="match_parent" android:layout_height="54dp" android:hint="Email address" android:inputType="textEmailAddress" android:singleLine="true" android:paddingStart="14dp" android:paddingEnd="14dp" android:background="@drawable/bg_input"/>
+            <EditText android:id="@+id/etPassword" android:layout_width="match_parent" android:layout_height="54dp" android:hint="Password" android:inputType="textPassword" android:singleLine="true" android:paddingStart="14dp" android:paddingEnd="14dp" android:background="@drawable/bg_input" android:layout_marginTop="14dp"/>
+            <Button android:id="@+id/btnLogin" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Login" style="@style/PrimaryButton" android:layout_marginTop="22dp"/>
+            <Button android:id="@+id/btnGoRegister" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Create new account" style="@style/SecondaryButton" android:layout_marginTop="10dp"/>
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EVERY DROP COUNTS" android:textColor="@color/blood_red" android:textStyle="bold" android:textSize="12sp" android:letterSpacing="0.12" android:layout_marginTop="28dp" android:layout_marginBottom="20dp"/>
+    </LinearLayout>
+</ScrollView>

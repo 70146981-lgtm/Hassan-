@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="Notifications">
+        <SwitchPreferenceCompat android:key="pref_notifications" android:title="Enable notifications" android:defaultValue="true" android:summaryOn="Notifications are ON" android:summaryOff="Notifications are OFF"/>
+        <SwitchPreferenceCompat android:key="pref_reminder" android:title="Donation reminder (Alarm)" android:defaultValue="false" android:summaryOn="Reminder repeats every 15 min (demo)" android:summaryOff="Reminder is OFF"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="Profile">
+        <EditTextPreference xmlns:app="http://schemas.android.com/apk/res-auto" android:key="pref_city" android:title="Your city" android:defaultValue="Lahore" app:useSimpleSummaryProvider="true"/>
+    </PreferenceCategory>
+</PreferenceScreen>
